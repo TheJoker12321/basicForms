@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6)), url(./images/OIP\ \(5\).webp);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+        form {
+            display: flex;
+        }
+        #coloring {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    
+    <form action="http://localhost:3001/addTask" method="post">
+        <fieldset>
+            <legend id="coloring">Add task</legend>
+
+            <label for="taskName" id="coloring">Name:</label>
+            <input id="taskName" type="text" name="taskName" placeholder="Task1" required>
+            
+            <br>
+            <br>
+
+            <label for="message" id="coloring">Task :
+                <textarea name="Task" id="message" rows="4" required></textarea>
+            </label>
+            
+            <br>
+            <br>
+            
+            <button type="submit">submit</button>
+
+        </fieldset>
+    </form>
+
+</body>
+</html>
